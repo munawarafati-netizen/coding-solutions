@@ -42,8 +42,8 @@ Output: [[1,4],[2,5],[3,6]]
 
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 15.7 MB (beats 90.12%)  
-**Submitted:** 2026-12-03T06:42:20.542Z  
+**Memory:** 15.7 MB (beats 99.06%)  
+**Submitted:** 2026-12-03T06:42:50.975Z  
 
 ```c
 
